@@ -1,0 +1,83 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage
+    xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+    xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+    x:Class="Mini_aplikacija.Pages.MainPage"
+    BackgroundColor="#F4F6FA">
+
+    <ScrollView>
+        <VerticalStackLayout
+            Padding="25"
+            Spacing="20"
+            VerticalOptions="Center">
+
+            <Label
+                Text="Kalkulator brzine"
+                FontSize="30"
+                FontAttributes="Bold"
+                TextColor="#202A44"
+                HorizontalOptions="Center"/>
+
+            <Label
+                Text="Izračunajte prosječnu brzinu putovanja"
+                FontSize="14"
+                TextColor="Gray"
+                HorizontalOptions="Center"/>
+
+            <VerticalStackLayout Spacing="8">
+                <Label
+                    Text="Prijeđena udaljenost (km)"
+                    FontAttributes="Bold"
+                    TextColor="#202A44"/>
+
+                <Entry
+                    x:Name="udaljenostEntry"
+                    Placeholder="Unesite udaljenost"
+                    Keyboard="Numeric"
+                    BackgroundColor="White"/>
+            </VerticalStackLayout>
+
+            <VerticalStackLayout Spacing="8">
+                <Label
+                    Text="Vrijeme putovanja (h)"
+                    FontAttributes="Bold"
+                    TextColor="#202A44"/>
+
+                <Entry
+                    x:Name="vrijemeEntry"
+                    Placeholder="Unesite vrijeme"
+                    Keyboard="Numeric"
+                    BackgroundColor="White"/>
+            </VerticalStackLayout>
+
+            <Button
+                Text="Izračunaj brzinu"
+                x:Name="izracunajButton"
+                Clicked="OnIzracunajClicked"
+                BackgroundColor="#2563EB"
+                TextColor="White"
+                CornerRadius="12"
+                HeightRequest="55"/>
+
+            <VerticalStackLayout
+                Spacing="8"
+                HorizontalOptions="Center">
+
+                <Label
+                    Text="Prosječna brzina"
+                    FontSize="18"
+                    TextColor="#202A44"/>
+
+                <Label
+                    x:Name="rezultatLabel"
+                    Text="0 km/h"
+                    FontSize="32"
+                    FontAttributes="Bold"
+                    TextColor="#2563EB"/>
+
+            </VerticalStackLayout>
+
+        </VerticalStackLayout>
+    </ScrollView>
+
+</ContentPage>
